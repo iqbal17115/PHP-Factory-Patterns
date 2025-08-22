@@ -1,0 +1,10 @@
+{
+    "name": "iqbal/factory-design-patterns",
+    "autoload": {
+        "psr-4": {
+            "FactoryPattern\\": "src/FactoryPattern/",
+            "AbstractFactoryPattern\\": "src/AbstractFactoryPattern/"
+        }
+    },
+    "require": {}
+}
